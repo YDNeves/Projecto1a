@@ -1,0 +1,49 @@
+body {
+	background-color: #f4f6f9;
+	color: #333333;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-custom {
+	background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%);
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+	font-weight: 600;
+}
+
+.main-container {
+	max-width: 1050px;
+	margin: 32px auto;
+	padding: 0 15px;
+}
+
+.form-wrapper {
+	max-width: 620px;
+	margin: 36px auto;
+	padding: 0 15px;
+}
+
+.card-custom {
+	background-color: #ffffff;
+	border: none;
+	border-radius: 10px;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+	padding: 28px;
+}
+
+.page-title {
+	margin: 0;
+	font-size: 1.5rem;
+	font-weight: 600;
+	color: #1e3c72;
+}
+
+.table tbody tr {
+	vertical-align: middle;
+}
+
+.table tbody tr:hover {
+	background-color: #f1f5ff;
+}

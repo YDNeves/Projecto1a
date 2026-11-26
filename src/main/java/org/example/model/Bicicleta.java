@@ -1,4 +1,4 @@
-package org.example.Model;
+package org.example.model;
 
 public class Bicicleta extends Transporte {
     private boolean temMarchas;
